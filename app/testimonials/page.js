@@ -77,11 +77,11 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="testimonial-item-body">
                   <div className="testimonial-item-content">
-                    <p>&quot; Working with this team was one of the best decisions we made during home renovation. They took time to truly understand our lifestyle &amp; the challenges we faced with space &quot;</p>
+                    <p> We honestly didn’t know where to start with the redesign, but they made the whole process feel simple. The house finally feels like our home now.</p>
                   </div>
                   <div className="testimonial-author-content">
-                    <h3>Brooklyn Simmons</h3>
-                    <p>Homeowner</p>
+                    <h3>Emily Carter</h3>
+                    
                   </div>
                 </div>
               </div>
@@ -97,11 +97,11 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="testimonial-item-body">
                   <div className="testimonial-item-content">
-                    <p>&quot; Their team redesigned our office space with creativity and precision. The result is a functional, modern environment that has improved both productivity and aesthetics. &quot;</p>
+                    <p>I liked that they focused on what would actually work for our daily life, not just what looked good in pictures. The space feels comfortable and practical.</p>
                   </div>
                   <div className="testimonial-author-content">
-                    <h3>Leslie Alexander</h3>
-                    <p>Interior Design Assistant</p>
+                    <h3> Michael Harris </h3>
+                   
                   </div>
                 </div>
               </div>
@@ -117,11 +117,11 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="testimonial-item-body">
                   <div className="testimonial-item-content">
-                    <p>&quot; The architects and designers really understood our vision for the office space. The result is a modern, efficient workspace that impresses clients and inspires our team every day. &quot;</p>
+                    <p>The team was super easy to work with. They listened to our ideas, gave honest suggestions, and never made the process feel stressful.</p>
                   </div>
                   <div className="testimonial-author-content">
-                    <h3>Kristin Watson</h3>
-                    <p>Lead Architect</p>
+                    <h3>Jessica Moore</h3>
+                   
                   </div>
                 </div>
               </div>
@@ -137,11 +137,11 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="testimonial-item-body">
                   <div className="testimonial-item-content">
-                    <p>&quot; From initial consultation to project completion, the team guided me every step of the way. They turned my cramped apartment into a spacious, elegant, and functional home. &quot;</p>
+                    <p>We’ve had so many compliments from friends since the renovation. Everything feels clean, warm, and really well put together.</p>
                   </div>
                   <div className="testimonial-author-content">
-                    <h3>Kathryn Murphy</h3>
-                    <p>Senior Interior Designer</p>
+                    <h3>Daniel Reed</h3>
+                  
                   </div>
                 </div>
               </div>
@@ -157,11 +157,11 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="testimonial-item-body">
                   <div className="testimonial-item-content">
-                    <p>&quot; Their expertise in commercial design is unmatched. The store layout is not only visually appealing but also highly functional, helping us enhance customer experience and increase sales. &quot;</p>
+                    <p>I was worried the design would feel too modern or cold, but they balanced everything perfectly. It feels cozy while still looking elegant.</p>
                   </div>
                   <div className="testimonial-author-content">
-                    <h3>Jerome Bell</h3>
-                    <p>Head of Design</p>
+                    <h3>Olivia Scott</h3>
+                   
                   </div>
                 </div>
               </div>
@@ -177,11 +177,73 @@ export default function TestimonialsPage() {
                 </div>
                 <div className="testimonial-item-body">
                   <div className="testimonial-item-content">
-                    <p>&quot; The team&apos;s approach to design is both creative and practical. They helped me reimagine my living space, and the result is a home that feels bigger, brighter, and more welcoming than I ever imagined. &quot;</p>
+                    <p>They paid attention to little details we probably would’ve never thought about ourselves, and those details honestly made the biggest difference.</p>
                   </div>
                   <div className="testimonial-author-content">
-                    <h3>Darlene Robertson</h3>
-                    <p>Urban Planner</p>
+                    <h3>Ryan Mitchell</h3>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+
+              {/* Testimonial 6 */}
+              <div className="col-xl-4 col-md-6">
+              <div className="testimonial-item wow fadeInUp" data-wow-delay="1s">
+                <div className="testimonial-item-header">
+                  <div className="testimonial-item-quote">
+                    <img src="/assets/images/testimonial-item-quote.svg" alt="" />
+                  </div>
+                </div>
+                <div className="testimonial-item-body">
+                  <div className="testimonial-item-content">
+                    <p> They didn’t just decorate the space they really helped improve how we use it. Everything feels more open and organized now. </p>
+                  </div>
+                  <div className="testimonial-author-content">
+                    <h3> Chloe Adams </h3>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+              {/* Testimonial 6 */}
+              <div className="col-xl-4 col-md-6">
+              <div className="testimonial-item wow fadeInUp" data-wow-delay="1s">
+                <div className="testimonial-item-header">
+                  <div className="testimonial-item-quote">
+                    <img src="/assets/images/testimonial-item-quote.svg" alt="" />
+                  </div>
+                </div>
+                <div className="testimonial-item-body">
+                  <div className="testimonial-item-content">
+                    <p> The final result looked beautiful, but more importantly, it feels good to actually live in the space every day. That’s what stood out to me. </p>
+                  </div>
+                  <div className="testimonial-author-content">
+                    <h3>Ethan Cooper</h3>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+              {/* Testimonial 6 */}
+              <div className="col-xl-4 col-md-6">
+              <div className="testimonial-item wow fadeInUp" data-wow-delay="1s">
+                <div className="testimonial-item-header">
+                  <div className="testimonial-item-quote">
+                    <img src="/assets/images/testimonial-item-quote.svg" alt="" />
+                  </div>
+                </div>
+                <div className="testimonial-item-body">
+                  <div className="testimonial-item-content">
+                    <p>What I appreciated most was the communication. We always knew what was happening, and they were patient with every change we requested.</p>
+                  </div>
+                  <div className="testimonial-author-content">
+                    <h3>Sophia Walker</h3>
+                    
                   </div>
                 </div>
               </div>

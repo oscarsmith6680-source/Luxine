@@ -71,8 +71,8 @@ export default function ContactPage() {
             <div className="col-xl-5">
               <div className="contact-us-box">
                 <div className="contact-us-box-content wow fadeInUp">
-                  <h3>Get In Touch</h3>
-                  <p>We&apos;d love to hear from you! Whether you have questions, need a consultation, or want to discuss a new project.</p>
+                  <h3> Contact Us </h3>
+                  <p> We’re here to discuss your ideas, answer your questions, and help you create a space that feels truly yours. </p>
                 </div>
 
                 <div className="contact-info-list">
@@ -115,9 +115,9 @@ export default function ContactPage() {
             <div className="col-xl-7">
               <div className="contact-us-form">
                 <div className="section-title">
-                  <h3 className="wow fadeInUp">Get In Touch</h3>
-                  <h2 className="text-anime-style-3" data-cursor="-opaque">Send Us A Message</h2>
-                  <p className="wow fadeInUp" data-wow-delay="0.2s">Have a question, project idea, or design inquiry? We&apos;d love to hear from you! Whether you&apos;re looking for expert advice, a consultation, or just want to explore design possibilities.</p>
+                  <h3 className="wow fadeInUp"> Start Your Project </h3>
+                  <h2 className="text-anime-style-3" data-cursor="-opaque"> We’d Love to Hear Your Ideas </h2>
+                  <p className="wow fadeInUp" data-wow-delay="0.2s"> From interior consultations to complete design solutions, our team is ready to guide you through every step. </p>
                 </div>
 
                 <div className="contact-form">

@@ -197,6 +197,55 @@ a:focus{
     transform-origin: left;
 }
 
+/* ── CSS Reveal Animation (replaces GSAP) ─────────────────────────────────── */
+@-webkit-keyframes luxineRevealIn {
+  from { -webkit-transform: translateX(-100%); transform: translateX(-100%); }
+  to   { -webkit-transform: translateX(0);     transform: translateX(0);     }
+}
+@keyframes luxineRevealIn {
+  from { -webkit-transform: translateX(-100%); transform: translateX(-100%); }
+  to   { -webkit-transform: translateX(0);     transform: translateX(0);     }
+}
+@-webkit-keyframes luxineRevealImgIn {
+  from { -webkit-transform: translateX(100%); transform: translateX(100%); }
+  to   { -webkit-transform: translateX(0);    transform: translateX(0);    }
+}
+@keyframes luxineRevealImgIn {
+  from { -webkit-transform: translateX(100%); transform: translateX(100%); }
+  to   { -webkit-transform: translateX(0);    transform: translateX(0);    }
+}
+.reveal {
+    -webkit-transform: translateX(-100%);
+            transform: translateX(-100%);
+}
+.reveal img {
+    -webkit-transform: translateX(100%);
+            transform: translateX(100%);
+}
+.reveal.is-revealed {
+    visibility: visible;
+    -webkit-animation: luxineRevealIn 1s cubic-bezier(.25,.46,.45,.94) forwards;
+            animation: luxineRevealIn 1s cubic-bezier(.25,.46,.45,.94) forwards;
+}
+.reveal.is-revealed img {
+    -webkit-animation: luxineRevealImgIn 1s cubic-bezier(.25,.46,.45,.94) forwards;
+            animation: luxineRevealImgIn 1s cubic-bezier(.25,.46,.45,.94) forwards;
+}
+
+/* ── Text heading animations (replaces GSAP SplitText) ────────────────────── */
+.luxine-anim-init {
+    opacity: 0;
+    -webkit-transform: translateY(22px);
+            transform: translateY(22px);
+}
+.luxine-anim-init.is-visible {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+    -webkit-transition: opacity .75s ease, -webkit-transform .75s ease;
+            transition: opacity .75s ease, transform .75s ease;
+}
+
 .row{
     margin-right: -15px;
     margin-left: -15px;
@@ -355,11 +404,11 @@ a:focus{
 }
 
 .section-title h1{
-	font-size: 80px;
+	font-size: 55px;
 	font-weight: 400;
 	line-height: 1.1em;
 	letter-spacing: -0.02em;
-	text-transform: uppercase;
+	text-transform: capitalize;
 	margin-bottom: 0;
 	cursor: none;
 }
@@ -369,7 +418,7 @@ a:focus{
 	font-weight: 400;
 	line-height: 1.2em;
 	letter-spacing: -0.02em;
-	text-transform: uppercase;
+	text-transform: capitalize;
 	margin-bottom: 0;
 	cursor: none;
 }
@@ -2903,7 +2952,7 @@ header.main-header .header-sticky.active{
 	justify-content: space-between;
 	gap: 20px;
 	border-top: 1px solid var(--dark-divider-color);
-	padding: 40px 0 60px;
+	padding: 40px 0 20px;
 	margin-top: 60px;
 }
 

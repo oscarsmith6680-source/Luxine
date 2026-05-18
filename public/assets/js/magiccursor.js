@@ -100,14 +100,14 @@ class Cursor {
     }
 
     move(x, y, duration) {
-        gsap.to(this.el, {
-            x: x || this.pos.x,
-            y: y || this.pos.y,
-            force3D: true,
-            overwrite: true,
-            ease: this.options.ease,
-            duration: this.visible ? (duration || this.options.speed) : 0
-        });
+        var targetX = (x !== undefined && x !== null) ? x : this.pos.x;
+        var targetY = (y !== undefined && y !== null) ? y : this.pos.y;
+        var dur = this.visible ? (duration !== undefined ? duration : this.options.speed) : 0;
+        var el = this.el[0];
+        el.style.transition = dur
+            ? 'transform ' + dur + 's cubic-bezier(0.16, 1, 0.3, 1)'
+            : 'none';
+        el.style.transform = 'translate3d(' + targetX + 'px, ' + targetY + 'px, 0)';
     }
 
     show() {

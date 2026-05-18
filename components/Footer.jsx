@@ -20,8 +20,7 @@ export default function Footer() {
                 </div>
                 <div className="about-footer-content">
                   <p>
-                    Absolutely. We can incorporate your existing furniture, décor, and layout
-                    preferences into the new design to maintain continuity and budget efficiency.
+                  Follow us for interior inspiration, space transformations, and everyday design ideas that feel timeless and personal. 
                     
                   </p>
                 </div>
@@ -55,11 +54,9 @@ export default function Footer() {
           {/* Newsletter column */}
           <div className="col-xl-4">
             <div className="footer-newsletter-box">
-              <h3>Subscribe for Architecture &amp; Interior Updates</h3>
+              <h3> Disclaimer : </h3>
               <p>
-                Absolutely. We can incorporate your existing furniture, décor, and layout
-                preferences into the new design Absolutely. We can incorporate your existing furniture, décor, and layout
-                preferences into the new design Absolutely.
+              The information, designs, and visual content presented on this website are intended for general informational and creative presentation purposes only. Project outcomes, visuals, materials, and timelines may vary depending on site conditions, project scope, and execution requirements.
               </p>
             </div>
           </div>
@@ -131,7 +128,16 @@ export default function Footer() {
           <div className="col-lg-12">
             <div className="footer-copyright">
               <div className="footer-copyright-text">
-                <p>Copyright &copy; 2025 All Rights Reserved. Developed By TechoMatrix</p>
+                <p>Copyright &copy; 2025 All Rights Reserved.{' '}
+                  <a
+                    href="https://techomatrix.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: 'inherit', textDecoration: 'none' }}
+                  >
+                    Developed By TechoMatrix
+                  </a>
+                </p>
               </div>
               <div className="footer-privacy-policy">
                 <ul>

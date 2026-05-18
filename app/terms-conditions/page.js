@@ -37,22 +37,34 @@ export default function TermsConditionsPage() {
       ───────────────────────────────────────── */}
       <div className="our-scrolling-ticker">
         <div className="scrolling-ticker-box">
-          {[0, 1].map((i) => (
-            <div className="scrolling-content" key={i}>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Building Design</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Construction</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Commercial Projects</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Interior &amp; Exterior Design</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Building Design</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Construction</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Commercial Projects</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Interior &amp; Exterior Design</span>
-              <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
-            </div>
-          ))}
+          <div className="scrolling-content">
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Building Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Construction</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Commercial Projects</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Interior &amp; Exterior Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Building Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Construction</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Commercial Projects</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Interior &amp; Exterior Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+          </div>
+          <div className="scrolling-content">
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Building Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Construction</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Commercial Projects</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Interior &amp; Exterior Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Building Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Construction</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Commercial Projects</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Interior &amp; Exterior Design</span>
+            <span><img src="/assets/images/icon-asterisk-white.svg" alt="" />Renovation &amp; Remodeling</span>
+          </div>
         </div>
       </div>
 
@@ -64,98 +76,162 @@ export default function TermsConditionsPage() {
 
           {/* Page intro */}
           <div className="row section-row">
-            <div className="col-lg-12">
+            <div className="col-lg-8">
               <div className="section-title">
                 <h3 className="wow fadeInUp">Please Read Carefully</h3>
                 <h2 className="text-anime-style-3" data-cursor="-opaque">
-                  Terms That Govern Our Services
+                  Introduction
                 </h2>
                 <p className="wow fadeInUp" data-wow-delay="0.2s">
-                  By accessing our website or engaging with Luxine&apos;s architecture and interior
-                  design services, you agree to be bound by these Terms &amp; Conditions. These terms
-                  were last updated on <strong>May 13, 2026</strong>. Please review them before
-                  proceeding.
+                  Welcome to our website. By accessing or using this website and our services, you agree to comply with and be bound by the following Terms &amp; Conditions. Please read them carefully before using our website or engaging with our services.
                 </p>
               </div>
             </div>
           </div>
 
-          {/* 10 terms points */}
+          {/* Terms points */}
           <div className="row">
             <div className="col-lg-8 col-md-10">
 
-              {[
-                {
-                  no: '01',
-                  heading: 'Acceptance of Terms',
-                  body: 'By using our website or engaging our services, you confirm that you are at least 18 years of age and agree to these Terms & Conditions in full. If you do not accept any part of these terms, please refrain from using our website or services.',
-                },
-                {
-                  no: '02',
-                  heading: 'Services Provided',
-                  body: 'Luxine offers architecture, interior design, 3D visualisation, and renovation consultancy services. All services are subject to a separate written agreement or proposal. We reserve the right to modify, suspend, or discontinue any service at any time without prior notice.',
-                },
-                {
-                  no: '03',
-                  heading: 'Intellectual Property',
-                  body: 'All content on this website — including designs, drawings, images, text, and branding — is the exclusive intellectual property of Luxine. You may not reproduce, distribute, or use any content for commercial purposes without our prior written permission.',
-                },
-                {
-                  no: '04',
-                  heading: 'Project Agreements & Scope',
-                  body: 'Each design project is governed by a separate project agreement that outlines the scope, deliverables, timelines, and fees. Any changes to the agreed scope must be approved in writing by both parties and may result in revised pricing or timelines.',
-                },
-                {
-                  no: '05',
-                  heading: 'Payment Terms',
-                  body: 'Fees for our services are outlined in the individual project proposal or agreement. Invoices are due within the timeframe specified. Late payments may incur interest charges, and we reserve the right to pause project work until outstanding balances are settled.',
-                },
-                {
-                  no: '06',
-                  heading: 'Client Responsibilities',
-                  body: 'You agree to provide accurate information, timely approvals, and access to spaces or documentation as required for project delivery. Delays caused by incomplete or incorrect information from your side may affect project timelines and are not the responsibility of Luxine.',
-                },
-                {
-                  no: '07',
-                  heading: 'Limitation of Liability',
-                  body: 'To the fullest extent permitted by law, Luxine shall not be liable for any indirect, incidental, or consequential damages arising from the use of our website or services. Our total liability in connection with any project shall not exceed the fees paid for that specific project.',
-                },
-                {
-                  no: '08',
-                  heading: 'Confidentiality',
-                  body: 'Both parties agree to keep confidential any proprietary information shared during the course of the project. This includes design concepts, pricing, client data, and business information. This obligation survives the termination of any agreement.',
-                },
-                {
-                  no: '09',
-                  heading: 'Termination',
-                  body: 'Either party may terminate a project agreement with written notice as specified in the individual contract. Upon termination, you agree to pay for all work completed up to the termination date. Luxine retains ownership of all unreleased design deliverables until payment is received in full.',
-                },
-                {
-                  no: '10',
-                  heading: 'Governing Law & Contact',
-                  body: 'These Terms & Conditions are governed by applicable law. Any disputes shall be resolved through good-faith negotiation before pursuing legal remedies. If you have questions about these terms, please contact us at legal@luxine.com or through the contact form on our website.',
-                },
-              ].map((point, idx) => (
-                <div
-                  className="faq-accordion mb-4 wow fadeInUp"
-                  key={point.no}
-                  data-wow-delay={`${idx * 0.05}s`}
-                >
-                  <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
-                    <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
-                      <div className="d-flex align-items-baseline gap-4">
-                        <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>
-                          {point.no}
-                        </span>
-                        <div>
-                          <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>{point.heading}</h3>
-                          <p className="mb-0" style={{ lineHeight: '1.75' }}>{point.body}</p>
-                        </div>
+              <div className="faq-accordion mb-4 wow fadeInUp">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>01</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Use of Website</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>This website is intended to provide information about our architecture, interior design, renovation, landscape, and visualization services. You agree to use this website only for lawful purposes and in a manner that does not affect the performance, security, or accessibility of the website.</p>
                       </div>
                     </div>
                   </div>
                 </div>
-              ))}
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.05s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>02</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Intellectual Property</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>All website content including text, images, graphics, layouts, branding, logos, designs, and visual material is the property of the company unless otherwise stated. Unauthorized copying, reproduction, distribution, or commercial use of any content is strictly prohibited without prior written permission.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.1s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>03</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Project Information &amp; Estimates</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>Any project timelines, pricing estimates, concepts, or consultations shared through the website or communication channels are subject to review, project scope, material selection, and final approval.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.15s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>04</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Design &amp; Visualization Disclaimer</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>3D renders, concepts, mood boards, layouts, and visual presentations are intended to provide design direction and visualization. Final executed results may vary slightly due to material availability, lighting conditions, site limitations, and practical execution factors.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.2s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>05</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Client Responsibilities</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>Clients are responsible for providing accurate project information, site details, measurements, approvals, and timely communication throughout the project process.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.25s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>06</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Third-Party Materials &amp; Services</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>Some projects may involve third-party vendors, contractors, suppliers, or materials. While we coordinate and recommend solutions carefully, availability, delays, or third-party performance may occasionally affect timelines or execution.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.3s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>07</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Payment Terms</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>Project payments, deposits, milestones, and related financial agreements will be discussed and finalized separately before project commencement.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.35s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>08</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Limitation of Liability</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>We strive to maintain accurate information and professional service standards; however, we are not liable for indirect, incidental, or consequential damages arising from website usage, delays, technical interruptions, or third-party involvement.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.4s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>09</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Privacy</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>Any personal information shared through contact forms, consultations, or communication channels will be handled responsibly and used only for project-related or communication purposes.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="faq-accordion mb-4 wow fadeInUp" data-wow-delay="0.45s">
+                <div className="accordion-item" style={{ border: 'none', background: 'transparent' }}>
+                  <div className="accordion-body px-0 py-4" style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+                    <div className="d-flex align-items-baseline gap-4">
+                      <span style={{ minWidth: '2.5rem', fontWeight: 700, opacity: 0.35, fontSize: '0.9rem', letterSpacing: '0.05em' }}>10</span>
+                      <div>
+                        <h3 className="mb-2" style={{ fontSize: '1.2rem', fontWeight: 700 }}>Changes to Terms</h3>
+                        <p className="mb-0" style={{ lineHeight: '1.75' }}>We reserve the right to update or modify these Terms &amp; Conditions at any time without prior notice. Continued use of the website constitutes acceptance of any updated terms.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
 
             </div>
           </div>

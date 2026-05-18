@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         {/* Google Fonts */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,7 +33,7 @@ export default function RootLayout({ children }) {
         <link rel="stylesheet" href="/assets/css/custom.css" />
       </head>
 
-      <body>
+      <body suppressHydrationWarning>
         <PluginInit />
         {children}
 
@@ -65,13 +65,8 @@ export default function RootLayout({ children }) {
         {/* Parallax */}
         <Script src="/assets/js/parallaxie.js" strategy="afterInteractive" />
 
-        {/* MagicCursor */}
-        <Script src="/assets/js/gsap.min.js" strategy="afterInteractive" />
+        {/* MagicCursor — jQuery-based only, no GSAP dependency */}
         <Script src="/assets/js/magiccursor.js" strategy="afterInteractive" />
-
-        {/* Text Effects */}
-        <Script src="/assets/js/SplitText.min.js" strategy="afterInteractive" />
-        <Script src="/assets/js/ScrollTrigger.min.js" strategy="afterInteractive" />
 
         {/* YouTube Player */}
         <Script src="/assets/js/jquery.mb.YTPlayer.min.js" strategy="afterInteractive" />

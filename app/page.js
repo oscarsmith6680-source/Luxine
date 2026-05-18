@@ -2,7 +2,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
 export const metadata = {
-  title: 'Luxine - Architecture & Interior Design HTML Template',
+  title: 'Luxine - Architecture & Interior Design',
   description:
     'Driven by innovation and guided by craftsmanship, we design architecture and interiors.',
 };
@@ -25,7 +25,7 @@ export default function HomePage() {
               <div className="hero-content">
                 <div className="section-title">
                   <h1 className="text-anime-style-3" data-cursor="-opaque">
-                    Architecture &amp; Interiors Crafted With Precision
+                  Designing Modern Interiors <br /> with Purpose & Style
                   </h1>
                 
                 </div>
@@ -121,19 +121,18 @@ export default function HomePage() {
                 <div className="section-title">
                   <h3 className="wow fadeInUp">About Us</h3>
                   <h2 className="text-anime-style-3" data-cursor="-opaque">
-                    Designing Spaces That Feel Like LUXURY Home
+                  High-Expertise in Delivering Quality Interior Projects
                   </h2>
                   <p className="wow fadeInUp" data-wow-delay="0.2s">
-                    We create elegant, high end interiors that reflect comfort, sophistication,
-                    and timeless beauty turning everyday living into a luxurious experience.
+                  We’ve refined our expertise in interior design and construction, creating spaces that feel welcoming, functional, and thoughtfully built for everyday living.
                   </p>
                 </div>
 
                 <div className="about-us-body">
                   <div className="about-us-list wow fadeInUp" data-wow-delay="0.4s">
                     <ul>
-                      <li>We ensuring every project reflects both beauty.</li>
-                      <li>We create spaces that are stylish, and efficient.</li>
+                      <li> Thoughtfully designed residential and commercial interiors </li>
+                      <li> Functional spaces crafted with comfort, detail, and lasting quality</li>
                     </ul>
                   </div>
 
@@ -146,8 +145,8 @@ export default function HomePage() {
                         </div>
                       </div>
                       <div className="about-us-item-content">
-                        <p>Our mission is to craft refined, elegant &amp; functional living space that redefine.</p>
-                        <ul><li>To Deliver Thoughtfully Crafted and Spaces</li></ul>
+                        <p>Our mission is to transform ordinary spaces into practical, welcoming environments connected to the people who use them every day.</p>
+                        <ul><li>To Create Interiors That Balance Comfort, Function & Character</li></ul>
                       </div>
                     </div>
 
@@ -159,8 +158,8 @@ export default function HomePage() {
                         </div>
                       </div>
                       <div className="about-us-item-content">
-                        <p>Our vision is to become a trusted leader in architecture &amp; interior design.</p>
-                        <ul><li>To Redefine Modern Living Through Design</li></ul>
+                        <p>Our vision is to design spaces that leave a lasting impression through thoughtful planning, refined aesthetics, and meaningful living experiences.</p>
+                        <ul><li>To Shape Modern Interiors That Feel Timeless & Human-Centered</li></ul>
                       </div>
                     </div>
                   </div>
@@ -204,7 +203,7 @@ export default function HomePage() {
               <div className="section-title">
                 <h3 className="wow fadeInUp">Our Services</h3>
                 <h2 className="text-anime-style-3" data-cursor="-opaque">
-                  Expert Design Service That Shape Beautiful Spaces
+                Creating Interiors for Homes & Workspaces
                 </h2>
               </div>
             </div>
@@ -225,7 +224,7 @@ export default function HomePage() {
           </div>
 
           <div className="row service-item-list">
-            <div className="col-xl-3 col-md-6">
+            <div className="col-12 col-md-6 col-lg-4">
               <div className="service-item active wow fadeInUp">
                 <div className="service-item-image">
                   <img src="/assets/images/service-1.jpg" alt="" />
@@ -237,7 +236,7 @@ export default function HomePage() {
                   <div className="service-item-body-content">
                     <div className="service-item-content">
                       <h2><a href="/services/residential-architecture">Residential Architecture</a></h2>
-                      <p>Designing modern, functional &amp; personalized high-quality homes</p>
+                      <p>Designing comfortable, modern homes with timeless architectural detail.</p>
                     </div>
                     <div className="service-item-btn">
                       <a href="/services/residential-architecture">
@@ -249,7 +248,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="col-xl-3 col-md-6">
+            <div className="col-12 col-md-6 col-lg-4">
               <div className="service-item wow fadeInUp" data-wow-delay="0.2s">
                 <div className="service-item-image">
                   <img src="/assets/images/service-1.jpg" alt="" />
@@ -261,7 +260,7 @@ export default function HomePage() {
                   <div className="service-item-body-content">
                     <div className="service-item-content">
                       <h2><a href="/services/commercial-architecture">Commercial Architecture</a></h2>
-                      <p>Creating innovative office space &amp; unique commercial buildings</p>
+                      <p> Creating practical and visually refined commercial spaces that support business growth  </p>
                     </div>
                     <div className="service-item-btn">
                       <a href="/services/commercial-architecture">
@@ -273,7 +272,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="col-xl-3 col-md-6">
+            <div className="col-12 col-md-6 col-lg-4">
               <div className="service-item wow fadeInUp" data-wow-delay="0.4s">
                 <div className="service-item-image">
                   <img src="/assets/images/service-1.jpg" alt="" />
@@ -285,7 +284,7 @@ export default function HomePage() {
                   <div className="service-item-body-content">
                     <div className="service-item-content">
                       <h2><a href="/services/interior-design-styling">Interior Design &amp; Styling</a></h2>
-                      <p>Curating elegant interiors with color, light, furniture &amp; material</p>
+                      <p>Crafting warm, elegant interiors through thoughtful layouts, materials, and personalized styling.</p>
                     </div>
                     <div className="service-item-btn">
                       <a href="/services/interior-design-styling">
@@ -297,7 +296,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="col-xl-3 col-md-6">
+            <div className="col-12 col-md-6 col-lg-4">
               <div className="service-item wow fadeInUp" data-wow-delay="0.6s">
                 <div className="service-item-image">
                   <img src="/assets/images/service-1.jpg" alt="" />
@@ -309,10 +308,58 @@ export default function HomePage() {
                   <div className="service-item-body-content">
                     <div className="service-item-content">
                       <h2><a href="/services/3d-visualization">3D Visualization</a></h2>
-                      <p>Offering realistic 3D models and virtual walkthroughs</p>
+                      <p>Creating realistic 3D visuals and walkthroughs to preview your space before execution.</p>
                     </div>
                     <div className="service-item-btn">
                       <a href="/services/3d-visualization">
+                        <img src="/assets/images/arrow-primary.svg" alt="" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-12 col-md-6 col-lg-4">
+              <div className="service-item wow fadeInUp" data-wow-delay="0.8s">
+                <div className="service-item-image">
+                  <img src="/assets/images/service-1.jpg" alt="" />
+                </div>
+                <div className="service-item-body">
+                  <div className="icon-box">
+                    <img src="/assets/images/icon-service-item-6.svg" alt="" />
+                  </div>
+                  <div className="service-item-body-content">
+                    <div className="service-item-content">
+                      <h2><a href="/services/renovation-remodeling">Renovation &amp; Remodeling</a></h2>
+                      <p>Modernizing spaces through smart upgrades and refined interior improvements.</p>
+                    </div>
+                    <div className="service-item-btn">
+                      <a href="/services/renovation-remodeling">
+                        <img src="/assets/images/arrow-primary.svg" alt="" />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-12 col-md-6 col-lg-4">
+              <div className="service-item wow fadeInUp" data-wow-delay="1s">
+                <div className="service-item-image">
+                  <img src="/assets/images/service-1.jpg" alt="" />
+                </div>
+                <div className="service-item-body">
+                  <div className="icon-box">
+                    <img src="/assets/images/icon-service-item-7.svg" alt="" />
+                  </div>
+                  <div className="service-item-body-content">
+                    <div className="service-item-content">
+                      <h2><a href="/services/landscape-design">Landscape Design</a></h2>
+                      <p>Designing outdoor spaces with greenery, pathways, and balanced layouts.</p>
+                    </div>
+                    <div className="service-item-btn">
+                      <a href="/services/landscape-design">
                         <img src="/assets/images/arrow-primary.svg" alt="" />
                       </a>
                     </div>
@@ -345,12 +392,10 @@ export default function HomePage() {
                 <div className="section-title">
                   <h3 className="wow fadeInUp">Why Choose Us</h3>
                   <h2 className="text-anime-style-3" data-cursor="-opaque">
-                    Your Trusted Partner From Start to Finish
+                  We Design Spaces that Feel Like Home
                   </h2>
                   <p className="wow fadeInUp" data-wow-delay="0.2s">
-                    We guide you through the design journey with transparency, professionalism,
-                    and personalized service, ensuring a smooth, enjoyable, and stress-free
-                    process.
+                  We create interiors that feel warm, functional, and comfortable spaces designed around the way you truly live and experience them every day.
                   </p>
                 </div>
 
@@ -360,11 +405,9 @@ export default function HomePage() {
                       <img src="/assets/images/icon-why-choose-us-item.svg" alt="" />
                     </div>
                     <div className="why-choose-item-content">
-                      <h3>Expertise You Can Trust</h3>
+                      <h3> Expertise You Can Trust </h3>
                       <p>
-                        With years of experience and a team of skilled professionals, we deliver
-                        innovative, functional, and beautifully crafted spaces that exceed
-                        expectations.
+                      With a strong focus on quality craftsmanship and practical design, we create interiors that balance comfort, aesthetics, and everyday functionality.
                       </p>
                     </div>
                   </div>
@@ -374,8 +417,8 @@ export default function HomePage() {
                   <div className="skills-progress-bar">
                     <div className="skillbar" data-percent="85%">
                       <div className="skill-data">
-                        <div className="skill-title">Residential Design</div>
-                        <div className="skill-no">85%</div>
+                        <div className="skill-title">Custom Interior Solutions </div>
+                        <div className="skill-no">90%</div>
                       </div>
                       <div className="skill-progress">
                         <div className="count-bar"></div>
@@ -385,7 +428,7 @@ export default function HomePage() {
                   <div className="skills-progress-bar">
                     <div className="skillbar" data-percent="95%">
                       <div className="skill-data">
-                        <div className="skill-title">Space Planning &amp; Layout</div>
+                        <div className="skill-title">Space Planning & Functionality </div>
                         <div className="skill-no">95%</div>
                       </div>
                       <div className="skill-progress">
@@ -422,8 +465,8 @@ export default function HomePage() {
                     </figure>
                   </div>
                   <div className="why-choose-counter-box">
-                    <h2><span className="counter">5000</span>+</h2>
-                    <h3>Hours of Design Work</h3>
+                    <h2><span className="counter">300</span>+</h2>
+                    <h3>Interior Projects Completed</h3>
                   </div>
                 </div>
               </div>
@@ -442,7 +485,7 @@ export default function HomePage() {
                   </div>
                 </div>
                 <p>
-                  Let&apos;s make something great work together.{' '}
+                Let’s Create a Space You’ll Love .{' '}
                   <a href="/contact">Get Free Quote</a>
                 </p>
               </div>
@@ -488,9 +531,9 @@ export default function HomePage() {
           <div className="row section-row align-items-center">
             <div className="col-xl-6">
               <div className="section-title">
-                <h3 className="wow fadeInUp">How It Works</h3>
+                <h3 className="wow fadeInUp">How Our System Works?</h3>
                 <h2 className="text-anime-style-3" data-cursor="-opaque">
-                  Transforming Your Ideas Into Stunning Spaces
+                A Simple Process from Concept to Completion
                 </h2>
               </div>
             </div>
@@ -498,9 +541,7 @@ export default function HomePage() {
               <div className="section-content-btn">
                 <div className="section-title-content wow fadeInUp" data-wow-delay="0.2s">
                   <p>
-                    From initial consultation to final execution, our structured design process
-                    ensures every project is handled with creativity, precision, and attention
-                    to detail.
+                  From understanding your vision to planning, designing, and final execution, we manage every step with attention to detail, clear communication, and a focus on creating spaces that feel functional, comfortable, and visually refined.
                   </p>
                 </div>
                 <div className="section-btn wow fadeInUp" data-wow-delay="0.4s">
@@ -518,11 +559,11 @@ export default function HomePage() {
                 </div>
                 <div className="how-works-item-body">
                   <div className="how-works-item-content">
-                    <h3>Consultation</h3>
-                    <p>We begin by understanding your life style, preferences, &amp; goals.</p>
+                    <h3>Initial Discussion</h3>
+                    <p> We understand your space, ideas, and design expectations. </p>
                     <ul>
-                      <li>Capturing Your Unique Vision</li>
-                      <li>Assessing Space</li>
+                      <li> Site visit & requirement discussion </li>
+                      <li> Layout planning & space evaluation </li>
                     </ul>
                   </div>
                   <div className="how-works-item-no"><h2>01</h2></div>
@@ -538,10 +579,10 @@ export default function HomePage() {
                 <div className="how-works-item-body">
                   <div className="how-works-item-content">
                     <h3>Concept Development</h3>
-                    <p>Our team creates mood boards, layout sketches, etc.</p>
+                    <p>Layouts, materials, and interior concepts are carefully planned.</p>
                     <ul>
-                      <li>Visualizing the Final Space in 3D</li>
-                      <li>Integrating Functionality</li>
+                      <li> 2D layouts, realistic 3D visualization & planning</li>
+                      <li> Material, color & lighting selection </li>
                     </ul>
                   </div>
                   <div className="how-works-item-no"><h2>02</h2></div>
@@ -556,11 +597,11 @@ export default function HomePage() {
                 </div>
                 <div className="how-works-item-body">
                   <div className="how-works-item-content">
-                    <h3>Design Execution</h3>
-                    <p>From material selection to furniture, lighting, and décor.</p>
+                    <h3>Project Execution</h3>
+                    <p>The interior work is managed with precision and coordination.</p>
                     <ul>
-                      <li>Ensuring Functional Excellence</li>
-                      <li>Managing Timelines</li>
+                      <li>Interior construction & custom fit-outs solutions</li>
+                      <li>Furniture, ceiling & flooring installation</li>
                     </ul>
                   </div>
                   <div className="how-works-item-no"><h2>03</h2></div>
@@ -575,11 +616,11 @@ export default function HomePage() {
                 </div>
                 <div className="how-works-item-body">
                   <div className="how-works-item-content">
-                    <h3>Final Reveal</h3>
-                    <p>We conduct a final walkthrough to ensure everything meets.</p>
+                    <h3>Space Completion</h3>
+                    <p>Final detailing and finishing bring the entire space together.</p>
                     <ul>
-                      <li>Client Walkthrough &amp; Feedback</li>
-                      <li>Presenting the Space</li>
+                      <li>Precise detailing & quality checks</li>
+                      <li>Turnkey interior delivery solutions</li>
                     </ul>
                   </div>
                   <div className="how-works-item-no"><h2>04</h2></div>
@@ -619,14 +660,12 @@ export default function HomePage() {
           <div className="row section-row">
             <div className="col-lg-12">
               <div className="section-title section-title-center">
-                <h3 className="wow fadeInUp">Our Pricing Plans</h3>
+                <h3 className="wow fadeInUp"> Pricing Plans</h3>
                 <h2 className="text-anime-style-3" data-cursor="-opaque">
-                  Simple &amp; Transparent Pricing
+                Designed Around Your Project Vision
                 </h2>
                 <p className="wow fadeInUp" data-wow-delay="0.2s">
-                  We believe in honest pricing with no hidden costs. Our clear packages are
-                  designed to offer complete transparency and value at every stage of your
-                  project.
+                Simple and transparent pricing options made for residential and commercial interior projects.
                 </p>
               </div>
             </div>
@@ -707,9 +746,9 @@ export default function HomePage() {
           <div className="row section-row">
             <div className="col-lg-12">
               <div className="section-title section-title-center">
-                <h3 className="wow fadeInUp">Our Testimonials</h3>
+                <h3 className="wow fadeInUp"> Client Testimonials </h3>
                 <h2 className="text-anime-style-3" data-cursor="-opaque">
-                  Voices of Appreciation from Our Happy Clients
+                Experiences That Reflect Our Work
                 </h2>
               </div>
             </div>
@@ -761,11 +800,11 @@ export default function HomePage() {
                         </div>
                         <div className="testimonial-item-body">
                           <div className="testimonial-item-content">
-                            <p>&quot; Working with this team was one of the best decisions we made during home renovation. They took time to truly understand our lifestyle &amp; the challenges we faced with space &quot;</p>
+                            <p> We had a rough idea of what we wanted, but they helped us bring everything together in a way that actually felt like us. The house feels calmer, warmer, and much more comfortable now. </p>
                           </div>
                           <div className="testimonial-author-content">
-                            <h3>Brooklyn Simmons</h3>
-                            <p>Homeowner</p>
+                            <h3>Emily Carter</h3>
+                            {/* <p>Homeowner</p> */}
                           </div>
                         </div>
                       </div>
@@ -783,11 +822,11 @@ export default function HomePage() {
                         </div>
                         <div className="testimonial-item-body">
                           <div className="testimonial-item-content">
-                            <p>&quot; Their team redesigned our office space with creativity and precision. The result is a functional, modern environment that has improved both productivity and aesthetics. &quot;</p>
+                            <p> I was honestly worried the process would be stressful, but the team made everything feel organized and easy. They kept us updated, listened carefully, and delivered exactly what they promised. </p>
                           </div>
                           <div className="testimonial-author-content">
-                            <h3>Leslie Alexander</h3>
-                            <p>Business Owner</p>
+                            <h3>Michael Anderson</h3>
+                           
                           </div>
                         </div>
                       </div>
@@ -805,11 +844,11 @@ export default function HomePage() {
                         </div>
                         <div className="testimonial-item-body">
                           <div className="testimonial-item-content">
-                            <p>&quot; Our stay was magical! Waking up to the sounds nature while enjoying comfort of bed was the best of worlds. The team made everything seamless, from check-in to organizing.&quot;</p>
+                            <p>What I loved most was that the design never felt too flashy or forced. It feels modern, but still cozy and practical for everyday life.</p>
                           </div>
                           <div className="testimonial-author-content">
-                            <h3>Kristin Watson</h3>
-                            <p>Homeowner</p>
+                            <h3>Jessica Miller</h3>
+                          
                           </div>
                         </div>
                       </div>
@@ -833,7 +872,7 @@ export default function HomePage() {
                   </div>
                 </div>
                 <p>
-                  Experience design where vision and precision come together beautifully -{' '}
+                Creating Interiors with Care, Detail & Purpose -{' '}
                   <a href="/contact">Contact Us Today</a>
                 </p>
                 <ul>
@@ -862,9 +901,9 @@ export default function HomePage() {
             <div className="col-xl-5">
               <div className="faqs-content">
                 <div className="section-title">
-                  <h3 className="wow fadeInUp">Frequently Asked Questions</h3>
+                  <h3 className="wow fadeInUp"> Frequently Asked Questions  </h3>
                   <h2 className="text-anime-style-3" data-cursor="-opaque">
-                    Your Design Questions Clearly Explained
+                  Helping You Understand Our Interior Services
                   </h2>
                 </div>
                 <div className="contact-us-circle wow fadeInUp" data-wow-delay="0.2s">
@@ -879,11 +918,11 @@ export default function HomePage() {
               <div className="faq-accordion" id="faqaccordion">
 
                 {[
-                  { id: 1, q: 'Q1. Can you work with my existing furniture or layout?',                      open: true,  delay: '' },
-                  { id: 2, q: 'Q2. What is the estimated cost for a design project?',                       open: false, delay: '0.2s' },
-                  { id: 3, q: 'Q3. Do you offer both residential and commercial design services?',          open: false, delay: '0.4s' },
-                  { id: 4, q: 'Q4. Will I be involved in selecting materials and finishes?',                open: false, delay: '0.6s' },
-                  { id: 5, q: 'Q5. Can you handle end-to-end execution along with design?',                 open: false, delay: '0.8s' },
+                  { id: 1, q: '01. What types of interior projects do you handle?',            open: true,  delay: '',     a: 'We work on residential, commercial, office, and customized interior projects designed around different space and lifestyle requirements.' },
+                  { id: 2, q: '02. Do you provide complete interior execution services?',      open: false, delay: '0.2s', a: 'Yes, we manage everything from design planning and 3D visualization to execution, detailing, and final finishing.' },
+                  { id: 3, q: '03. Can you customize the design according to our preferences?', open: false, delay: '0.4s', a: 'Absolutely. Every project is tailored around your style, space requirements, functionality, and overall vision.' },
+                  { id: 4, q: '04. Do you offer 3D designs before starting the project?',     open: false, delay: '0.6s', a: 'Yes, we provide realistic 3D renders and walkthroughs to help you visualize the space before execution begins.' },
+                  { id: 5, q: '05. How long does an interior project usually take?',           open: false, delay: '0.8s', a: 'Project timelines depend on the size and scope of the work, but we always focus on organized planning and timely delivery.' },
                 ].map((faq) => (
                   <div
                     className="accordion-item wow fadeInUp"
@@ -910,11 +949,7 @@ export default function HomePage() {
                       data-bs-parent="#faqaccordion"
                     >
                       <div className="accordion-body">
-                        <p>
-                          Absolutely. We can incorporate your existing furniture, décor, and
-                          layout preferences into the new design to maintain continuity and
-                          budget efficiency.
-                        </p>
+                        <p>{faq.a}</p>
                       </div>
                     </div>
                   </div>
